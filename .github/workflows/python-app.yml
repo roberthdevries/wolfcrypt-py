@@ -40,7 +40,7 @@ jobs:
     - name: Perform static checks
       run: |
         uv run ruff check
-        uv run ty check
+        uv run ty check --error-on-warning
     - name: Run tests using the locally built wheel
       run: |
         uv pip install --reinstall dist/*.whl
